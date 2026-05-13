@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Temporal Stance Lab</title>
+  <style>
+    body { font-family: Inter, system-ui, sans-serif; margin: 0; color: #18212f; background: #f7f9fc; }
+    main { max-width: 980px; margin: 0 auto; padding: 48px 20px; }
+    h1 { font-size: 42px; margin-bottom: 8px; }
+    .lede { font-size: 18px; line-height: 1.55; color: #405066; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 28px 0; }
+    .metric { background: white; border: 1px solid #dfe6ef; border-radius: 8px; padding: 18px; }
+    .metric strong { display: block; font-size: 28px; color: #0f766e; }
+    table { width: 100%; border-collapse: collapse; background: white; margin: 20px 0 32px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e6ebf2; font-size: 14px; }
+    th { background: #edf4f7; }
+    code { background: #e9eef5; padding: 2px 5px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Temporal Stance Lab</h1>
+  <p class="lede">A stance-detection baseline built on the public SemEval-2016 Task 6 dataset. The first report audits class balance, target balance, and majority-class performance before adding richer temporal and retrieval-assisted models.</p>
+  <section class="grid">
+    <div class="metric"><span>Rows</span><strong>2814</strong></div>
+    <div class="metric"><span>Targets</span><strong>5</strong></div>
+    <div class="metric"><span>Majority macro F1</span><strong>0.2153</strong></div>
+    <div class="metric"><span>95% CI</span><strong>0.2094-0.2205</strong></div>
+  </section>
+  <h2>Target and Stance Distribution</h2>
+  <table><thead><tr><th>AGAINST</th><th>FAVOR</th><th>NONE</th><th>target</th><th>total</th></tr></thead><tbody><tr><td>304</td><td>92</td><td>117</td><td>Atheism</td><td>513</td></tr><tr><td>15</td><td>212</td><td>168</td><td>Climate Change is a Real Concern</td><td>395</td></tr><tr><td>328</td><td>210</td><td>126</td><td>Feminist Movement</td><td>664</td></tr><tr><td>361</td><td>112</td><td>166</td><td>Hillary Clinton</td><td>639</td></tr><tr><td>334</td><td>105</td><td>164</td><td>Legalization of Abortion</td><td>603</td></tr></tbody></table>
+  <h2>Sequential Chunk Audit</h2>
+  <p>The source file has no timestamp. These chunks are a temporal-readiness diagnostic, not a claim about real chronology.</p>
+  <table><thead><tr><th>AGAINST</th><th>FAVOR</th><th>NONE</th><th>chunk</th><th>rows</th></tr></thead><tbody><tr><td>308</td><td>188</td><td>207</td><td>1</td><td>703</td></tr><tr><td>191</td><td>317</td><td>195</td><td>2</td><td>703</td></tr><tr><td>434</td><td>112</td><td>157</td><td>3</td><td>703</td></tr><tr><td>409</td><td>114</td><td>182</td><td>4</td><td>705</td></tr></tbody></table>
+  <h2>Next Modeling Step</h2>
+  <p>Add TF-IDF logistic regression and compare it with retrieval-assisted filtering and silver labels. The acceptance bar is improvement over the majority baseline with confidence intervals and calibration diagnostics.</p>
+</main>
+</body>
+</html>

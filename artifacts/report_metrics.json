@@ -1,0 +1,54 @@
+{
+  "dataset_url": "https://raw.githubusercontent.com/emsrc/SemEval2016_T6_Stance_Detection/master/semeval2016-task6-trainingdata-utf-8.txt",
+  "rows": 2814,
+  "targets": 5,
+  "stance_distribution": {
+    "AGAINST": 1342,
+    "FAVOR": 731,
+    "NONE": 741
+  },
+  "majority_macro_f1": 0.2153,
+  "majority_macro_f1_ci95": [
+    0.2094,
+    0.2205
+  ],
+  "mean_tweet_length": 108.4,
+  "temporal_proxy_chunks": [
+    {
+      "chunk": 1,
+      "rows": 703,
+      "stance_distribution": {
+        "AGAINST": 308,
+        "FAVOR": 188,
+        "NONE": 207
+      }
+    },
+    {
+      "chunk": 2,
+      "rows": 703,
+      "stance_distribution": {
+        "FAVOR": 317,
+        "NONE": 195,
+        "AGAINST": 191
+      }
+    },
+    {
+      "chunk": 3,
+      "rows": 703,
+      "stance_distribution": {
+        "AGAINST": 434,
+        "FAVOR": 112,
+        "NONE": 157
+      }
+    },
+    {
+      "chunk": 4,
+      "rows": 705,
+      "stance_distribution": {
+        "FAVOR": 114,
+        "AGAINST": 409,
+        "NONE": 182
+      }
+    }
+  ]
+}
